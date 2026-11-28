@@ -431,6 +431,90 @@
         109,
         210
       ]
+    },
+    {
+      "appId": "vhome",
+      "name": "VIDAA Home",
+      "icon": "icons/vhome.svg",
+      "url": "https://tvmodules-vidaa.vidaahub.com/home-os/V1.0/index-home-os.html?canLaunchingVidaaTV=true",
+      "bg": "#0091EA",
+      "glow": [
+        40,
+        185,
+        255
+      ]
+    },
+    {
+      "appId": "browser",
+      "name": "TV Browser",
+      "icon": "icons/browser.svg",
+      "url": "https://www.google.com/",
+      "bg": "#4285F4",
+      "glow": [
+        106,
+        173,
+        255
+      ]
+    },
+    {
+      "appId": "appstore",
+      "name": "App Store",
+      "icon": "icons/appstore.svg",
+      "url": "https://tvmodules-vidaa.vidaahub.com/home-os/V1.0/index-home-os.html?canLaunchingVidaaTV=true",
+      "bg": "#7B1FA2",
+      "glow": [
+        163,
+        71,
+        202
+      ]
+    },
+    {
+      "appId": "vod",
+      "name": "Vod On Demand",
+      "icon": "icons/vod.svg",
+      "url": "https://tvmodules-vidaa.vidaahub.com/home-os/V1.0/index-home-os.html?canLaunchingVidaaTV=true",
+      "bg": "#00897B",
+      "glow": [
+        40,
+        177,
+        163
+      ]
+    },
+    {
+      "appId": "vidaaart",
+      "name": "VIDAA Art",
+      "icon": "icons/vidaaart.svg",
+      "url": "https://tvmodules-vidaa.vidaahub.com/vidaa-art/V1.0/index-vidaa-art.html",
+      "bg": "#455A64",
+      "glow": [
+        109,
+        130,
+        140
+      ]
+    },
+    {
+      "appId": "adsprivacy",
+      "name": "Ads Privacy",
+      "icon": "icons/adsprivacy.svg",
+      "url": "https://ads-privacy.vidaahub.com/",
+      "bg": "#546E7A",
+      "glow": [
+        124,
+        150,
+        162
+      ]
+    },
+    {
+      "appId": "emanual",
+      "name": "E-Manual",
+      "icon": "icons/emanual.svg",
+      "url": "https://tvmodules-vidaa.vidaahub.com/home-os/V1.0/index-home-os.html?canLaunchingVidaaTV=true",
+      "bg": "#607D8B",
+      "glow": [
+        136,
+        165,
+        179
+      ]
     }
   ],
   "dock": [
