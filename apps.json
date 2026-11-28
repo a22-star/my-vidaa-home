@@ -3,7 +3,7 @@
     {
       "appId": "netflix",
       "name": "Netflix",
-      "icon": "icons/netflix.svg",
+      "icon": "icons/netflix.svg?v=2",
       "url": "https://www.netflix.com/",
       "bg": "#E50914",
       "glow": [
@@ -15,7 +15,7 @@
     {
       "appId": "disney",
       "name": "Disney+",
-      "icon": "icons/disney.svg",
+      "icon": "icons/disney.svg?v=2",
       "url": "https://cd-dmgz.bamgrid.com/bbd/hisense_tv/index.html",
       "bg": "#0e1a4a",
       "glow": [
@@ -27,7 +27,7 @@
     {
       "appId": "primevideo",
       "name": "Prime Video",
-      "icon": "icons/primevideo.svg",
+      "icon": "icons/primevideo.svg?v=2",
       "url": "https://www.primevideo.com/",
       "bg": "#00A8E1",
       "glow": [
@@ -39,7 +39,7 @@
     {
       "appId": "focus",
       "name": "Focus Sat",
-      "icon": "icons/focus.svg",
+      "icon": "icons/focus.svg?v=2",
       "url": "https://fsrostatic.solocoo.tv/html5",
       "bg": "#d6001c",
       "glow": [
@@ -51,7 +51,7 @@
     {
       "appId": "hbomax",
       "name": "HBO Max",
-      "icon": "icons/hbomax.svg",
+      "icon": "icons/hbomax.svg?v=2",
       "url": "https://vidaa.play.max.com/",
       "bg": "#002BE7",
       "glow": [
@@ -63,7 +63,7 @@
     {
       "appId": "voyo",
       "name": "VOYO.ro",
-      "icon": "icons/voyo.svg",
+      "icon": "icons/voyo.svg?v=2",
       "url": "https://voyo-smarttv.apps.voyo.ro/builds/vidaa/index.html",
       "bg": "#ff6600",
       "glow": [
@@ -75,7 +75,7 @@
     {
       "appId": "antena",
       "name": "AntenaPlay",
-      "icon": "icons/antena.svg",
+      "icon": "icons/antena.svg?v=2",
       "url": "https://tv-app.antenaplay.ro/",
       "bg": "#e30613",
       "glow": [
@@ -87,7 +87,7 @@
     {
       "appId": "appletv",
       "name": "Apple TV",
-      "icon": "icons/appletv.svg",
+      "icon": "icons/appletv.svg?v=2",
       "url": "https://atve.tv.apple.com/94819831-5404-4438-810e-afb648d6a826/tvw_1dc2aab0a313427dbc11818be8a18bd9/",
       "bg": "#111214",
       "glow": [
@@ -99,7 +99,7 @@
     {
       "appId": "megogo",
       "name": "MEGOGO",
-      "icon": "icons/megogo.svg",
+      "icon": "icons/megogo.svg?v=2",
       "url": "https://hisense-app.megogo.net",
       "bg": "#ff7f00",
       "glow": [
@@ -111,7 +111,7 @@
     {
       "appId": "skyshowtime",
       "name": "SkyShowtime",
-      "icon": "icons/skyshowtime.svg",
+      "icon": "icons/skyshowtime.svg?v=2",
       "url": "https://tv.clients.skyshowtime.com/vidaa.html",
       "bg": "#FFB800",
       "glow": [
@@ -123,7 +123,7 @@
     {
       "appId": "rakuten",
       "name": "Rakuten TV",
-      "icon": "icons/rakuten.svg",
+      "icon": "icons/rakuten.svg?v=2",
       "url": "https://prod-hisense-ui40-app.rakuten.tv/",
       "bg": "#BF0000",
       "glow": [
@@ -135,7 +135,7 @@
     {
       "appId": "uefa",
       "name": "UEFA.tv",
-      "icon": "icons/uefa.svg",
+      "icon": "icons/uefa.svg?v=2",
       "url": "https://dice-tv.imggaming.com/vidaa/dce.uefatv/index.html#/",
       "bg": "#1a3a7a",
       "glow": [
@@ -147,7 +147,7 @@
     {
       "appId": "sweet",
       "name": "SWEET.TV",
-      "icon": "icons/sweet.svg",
+      "icon": "icons/sweet.svg?v=2",
       "url": "https://vidaa.sweet.tv/",
       "bg": "#ff4081",
       "glow": [
@@ -159,7 +159,7 @@
     {
       "appId": "digi",
       "name": "DIGI TV",
-      "icon": "icons/digi.svg",
+      "icon": "icons/digi.svg?v=2",
       "url": "https://apitv-cdn.digionline.ro/vidaa/",
       "bg": "#0055a5",
       "glow": [
@@ -171,7 +171,7 @@
     {
       "appId": "redbull",
       "name": "Red Bull TV",
-      "icon": "icons/redbull.svg",
+      "icon": "icons/redbull.svg?v=2",
       "url": "https://vidaa-v2.redbull.tv",
       "bg": "#17429B",
       "glow": [
@@ -183,7 +183,7 @@
     {
       "appId": "deezer",
       "name": "DEEZER",
-      "icon": "icons/deezer.svg",
+      "icon": "icons/deezer.svg?v=2",
       "url": "https://tv2.deezer.com/hisense",
       "bg": "#A238FF",
       "glow": [
@@ -195,7 +195,7 @@
     {
       "appId": "spotify",
       "name": "Spotify",
-      "icon": "icons/spotify.svg",
+      "icon": "icons/spotify.svg?v=2",
       "url": "https://api-partner.spotify.com/tvapp?platform=vidaa",
       "bg": "#1DB954",
       "glow": [
@@ -207,7 +207,7 @@
     {
       "appId": "haystack",
       "name": "Haystack TV",
-      "icon": "icons/haystack.svg",
+      "icon": "icons/haystack.svg?v=2",
       "url": "https://dn6q4f0q0kh23.cloudfront.net/receiver/hisense/haystackreceiver.html",
       "bg": "#2c3e50",
       "glow": [
@@ -219,7 +219,7 @@
     {
       "appId": "crunchyroll",
       "name": "Crunchyroll",
-      "icon": "icons/crunchyroll.svg",
+      "icon": "icons/crunchyroll.svg?v=2",
       "url": "https://www.crunchyroll.com/tetsuo/hisense-vidaa/",
       "bg": "#F47521",
       "glow": [
@@ -231,7 +231,7 @@
     {
       "appId": "triller",
       "name": "Triller TV",
-      "icon": "icons/triller.svg",
+      "icon": "icons/triller.svg?v=2",
       "url": "https://ott-apps.fite.tv/hisense/index.html",
       "bg": "#1c1c1e",
       "glow": [
@@ -243,7 +243,7 @@
     {
       "appId": "nba",
       "name": "NBA",
-      "icon": "icons/nba.svg",
+      "icon": "icons/nba.svg?v=2",
       "url": "https://cweb-ott.nba.com/",
       "bg": "#1C58F2",
       "glow": [
@@ -255,7 +255,7 @@
     {
       "appId": "dazn",
       "name": "DAZN",
-      "icon": "icons/dazn.svg",
+      "icon": "icons/dazn.svg?v=2",
       "url": "https://tv.dazn.com/app/vidaa/",
       "bg": "#111214",
       "glow": [
@@ -267,7 +267,7 @@
     {
       "appId": "iwant",
       "name": "iWant",
-      "icon": "icons/iwant.svg",
+      "icon": "icons/iwant.svg?v=2",
       "url": "https://livingroom.iwanttfc.com/vidaa/index.html",
       "bg": "#e6007e",
       "glow": [
@@ -279,7 +279,7 @@
     {
       "appId": "france24",
       "name": "France24",
-      "icon": "icons/france24.svg",
+      "icon": "icons/france24.svg?v=2",
       "url": "https://france24.tv.dotscreen.com/hisense/index.html?languages=EN,FR,ES,AR",
       "bg": "#0055a4",
       "glow": [
@@ -291,7 +291,7 @@
     {
       "appId": "plex",
       "name": "Plex",
-      "icon": "icons/plex.svg",
+      "icon": "icons/plex.svg?v=2",
       "url": "https://app.plex.tv/tv-vidaa",
       "bg": "#E5A00D",
       "glow": [
@@ -303,7 +303,7 @@
     {
       "appId": "tet",
       "name": "Tet+",
-      "icon": "icons/tet.svg",
+      "icon": "icons/tet.svg?v=2",
       "url": "https://vidaa.tet.plus/",
       "bg": "#00a8e8",
       "glow": [
@@ -315,7 +315,7 @@
     {
       "appId": "accuweather",
       "name": "AccuWeather",
-      "icon": "icons/accuweather.svg",
+      "icon": "icons/accuweather.svg?v=2",
       "url": "https://www.accuweather.com/",
       "bg": "#0066CC",
       "glow": [
@@ -327,7 +327,7 @@
     {
       "appId": "mubi",
       "name": "MUBI",
-      "icon": "icons/mubi.svg",
+      "icon": "icons/mubi.svg?v=2",
       "url": "https://tv-production.mubi.com/vidaa/4.0.0/",
       "bg": "#111214",
       "glow": [
@@ -339,7 +339,7 @@
     {
       "appId": "toongoggles",
       "name": "ToonGoggles",
-      "icon": "icons/toongoggles.svg",
+      "icon": "icons/toongoggles.svg?v=2",
       "url": "https://html5.toongoggles.com/",
       "bg": "#ff6f00",
       "glow": [
@@ -351,7 +351,7 @@
     {
       "appId": "iqiyi",
       "name": "iQIYI",
-      "icon": "icons/iqiyi.svg",
+      "icon": "icons/iqiyi.svg?v=2",
       "url": "https://tv.iq.com",
       "bg": "#00be13",
       "glow": [
@@ -363,7 +363,7 @@
     {
       "appId": "eon",
       "name": "EON TV",
-      "icon": "icons/eon.svg",
+      "icon": "icons/eon.svg?v=2",
       "url": "https://vewd.global.united.cloud/",
       "bg": "#e60000",
       "glow": [
@@ -375,7 +375,7 @@
     {
       "appId": "ufc",
       "name": "UFC",
-      "icon": "icons/ufc.svg",
+      "icon": "icons/ufc.svg?v=2",
       "url": "https://tv.onvesper.com/vidaa/dce.ufc/index.html",
       "bg": "#E31837",
       "glow": [
@@ -387,7 +387,7 @@
     {
       "appId": "kyivstar",
       "name": "Kyivstar TV",
-      "icon": "icons/kyivstar.svg",
+      "icon": "icons/kyivstar.svg?v=2",
       "url": "https://prod.hisense.hisense.vidmind.cc/",
       "bg": "#00A9E0",
       "glow": [
@@ -399,7 +399,7 @@
     {
       "appId": "start",
       "name": "START",
-      "icon": "icons/start.svg",
+      "icon": "icons/start.svg?v=2",
       "url": "https://tvapps.start.ru/hisense/",
       "bg": "#ff3b30",
       "glow": [
@@ -411,7 +411,7 @@
     {
       "appId": "youtube",
       "name": "YouTube",
-      "icon": "icons/youtube.svg",
+      "icon": "icons/youtube.svg?v=2",
       "url": "https://www.youtube.com/tv",
       "bg": "#FF0000",
       "glow": [
@@ -423,7 +423,7 @@
     {
       "appId": "stremio",
       "name": "Stremio Lite",
-      "icon": "icons/stremio.svg",
+      "icon": "icons/stremio.svg?v=2",
       "url": "https://relvhgchz5.strem.io/hello-world/index.html",
       "bg": "#5845AA",
       "glow": [
@@ -435,7 +435,7 @@
     {
       "appId": "vhome",
       "name": "VIDAA Home",
-      "icon": "icons/vhome.svg",
+      "icon": "icons/vhome.svg?v=2",
       "url": "https://tvmodules-vidaa.vidaahub.com/home-os/V1.0/index-home-os.html?canLaunchingVidaaTV=true",
       "bg": "#0091EA",
       "glow": [
@@ -447,7 +447,7 @@
     {
       "appId": "browser",
       "name": "TV Browser",
-      "icon": "icons/browser.svg",
+      "icon": "icons/browser.svg?v=2",
       "url": "https://www.google.com/",
       "bg": "#4285F4",
       "glow": [
@@ -459,7 +459,7 @@
     {
       "appId": "appstore",
       "name": "App Store",
-      "icon": "icons/appstore.svg",
+      "icon": "icons/appstore.svg?v=2",
       "url": "https://tvmodules-vidaa.vidaahub.com/home-os/V1.0/index-home-os.html?canLaunchingVidaaTV=true",
       "bg": "#7B1FA2",
       "glow": [
@@ -471,7 +471,7 @@
     {
       "appId": "vod",
       "name": "Vod On Demand",
-      "icon": "icons/vod.svg",
+      "icon": "icons/vod.svg?v=2",
       "url": "https://tvmodules-vidaa.vidaahub.com/home-os/V1.0/index-home-os.html?canLaunchingVidaaTV=true",
       "bg": "#00897B",
       "glow": [
@@ -483,7 +483,7 @@
     {
       "appId": "vidaaart",
       "name": "VIDAA Art",
-      "icon": "icons/vidaaart.svg",
+      "icon": "icons/vidaaart.svg?v=2",
       "url": "https://tvmodules-vidaa.vidaahub.com/vidaa-art/V1.0/index-vidaa-art.html",
       "bg": "#455A64",
       "glow": [
@@ -495,7 +495,7 @@
     {
       "appId": "adsprivacy",
       "name": "Ads Privacy",
-      "icon": "icons/adsprivacy.svg",
+      "icon": "icons/adsprivacy.svg?v=2",
       "url": "https://ads-privacy.vidaahub.com/",
       "bg": "#546E7A",
       "glow": [
@@ -507,7 +507,7 @@
     {
       "appId": "emanual",
       "name": "E-Manual",
-      "icon": "icons/emanual.svg",
+      "icon": "icons/emanual.svg?v=2",
       "url": "https://tvmodules-vidaa.vidaahub.com/home-os/V1.0/index-home-os.html?canLaunchingVidaaTV=true",
       "bg": "#607D8B",
       "glow": [
