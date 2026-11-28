@@ -1,0 +1,50 @@
+{
+  "apps": [
+    {
+      "appId": "disney",
+      "name": "Disney+",
+      "icon": "disney.svg",
+      "url": "https://www.disneyplus.com/",
+      "bg": "rgb(18, 24, 58)",
+      "glow": [70, 100, 220]
+    },
+    {
+      "appId": "spotify",
+      "name": "Spotify",
+      "icon": "spotify.svg",
+      "url": "https://open.spotify.com/",
+      "bg": "rgb(16, 82, 44)",
+      "glow": [30, 215, 96]
+    },
+    {
+      "appId": "plex",
+      "name": "Plex",
+      "icon": "plex.svg",
+      "url": "https://app.plex.tv/",
+      "bg": "rgb(225, 152, 0)",
+      "glow": [230, 170, 30]
+    },
+    {
+      "appId": "appletv",
+      "name": "Apple TV+",
+      "icon": "appletv.svg",
+      "url": "https://tv.apple.com/",
+      "bg": "rgb(30, 30, 32)",
+      "glow": [235, 235, 240]
+    },
+    {
+      "appId": "dstv",
+      "name": "DStv",
+      "icon": "dstv.svg",
+      "url": "https://www.dstv.com/",
+      "bg": "rgb(20, 40, 90)",
+      "glow": [60, 120, 220]
+    }
+  ],
+  "dock": ["disney", "spotify", "plex", "appletv"],
+  "helper_dock": [],
+  "sources": [],
+  "browser": {},
+  "greeting_name": "",
+  "clock_24h": false
+}
