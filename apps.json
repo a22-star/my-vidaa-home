@@ -523,6 +523,7 @@
     "primevideo",
     "youtube"
   ],
+  "open_mode": "window",
   "helper_dock": [],
   "sources": [],
   "browser": {},
